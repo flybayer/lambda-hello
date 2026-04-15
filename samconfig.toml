@@ -1,0 +1,9 @@
+version = 0.1
+[default.deploy.parameters]
+stack_name = "lambda-handler"
+resolve_s3 = true
+s3_prefix = "lambda-handler"
+region = "us-east-1"
+profile = "fcadmin"
+capabilities = "CAPABILITY_IAM"
+image_repositories = ["NextjsFunction=289315123786.dkr.ecr.us-east-1.amazonaws.com/lambdahandlera5897570/nextjsfunction032c9ef3repo"]
